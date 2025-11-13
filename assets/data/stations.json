@@ -1,0 +1,5 @@
+[
+  {"chipid":"123","apodo":"MattLab I","ubicacion":"Buenos Aires, Tortuguitas","visitas":3487,"inactiva":false},
+  {"chipid":"456","apodo":"Villa Giardino","ubicacion":"Córdoba, Villa Giardino","visitas":558,"inactiva":true},
+  {"chipid":"789","apodo":"Expotécnica E.E.S.T.","ubicacion":"Buenos Aires, Tortuguitas","visitas":612,"inactiva":true}
+]
